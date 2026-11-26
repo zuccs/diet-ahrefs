@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="diet-ahrefs.jpg" alt="Diet Ahrefs logo" width="460">
+  <img src="diet-ahrefs.png" alt="Diet Ahrefs logo" width="460">
 </p>
 
 # Diet Ahrefs
